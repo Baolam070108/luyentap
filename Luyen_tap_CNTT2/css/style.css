@@ -1,0 +1,43 @@
+*boxs
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #183047;
+}
+
+h1{
+   font-size: 28;
+   color: #075E54;
+}
+
+h2{
+    font-size: 20;
+    color: #075E54;
+}
+
+strong{
+    color:  #B33A20;
+    font-weight: ;
+
+}
+
+th{
+    padding: 6px;
+    font-family: solid;
+    color: #A6B8C3;
+    box-shadow: 0 0 0 1px;
+}
+
+td{
+    padding: 6px;
+    font-family: solid;
+    color: #A6B8C3;
+    box-shadow: 0 0 0 1px;
+}
+
+button{
+    background-color: #075E54;
+    color: white;
+    padding: 8px;
+
+}

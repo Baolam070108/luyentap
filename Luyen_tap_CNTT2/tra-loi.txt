@@ -1,0 +1,23 @@
+Họ tên: Cao Bảo Lâm
+Mã sinh viên:B26DTCN092
+Lớp:CNTT2
+Mã đề A
+
+Câu 1
+_Vì đi sai đường dẫn
+viết lại : <link rel="stylesheet" href="css/style.css">
+Câu 3
+Chữ A nhận màu xanh teal
+Chữ B nhận màu purple
+Vì chữ A có bộ chọn Class nên có độ ưu tiên hơn
+còn chữ B có độ ưu tiên thấp hơn nên vẫn chọn màu purple
+sửa 
+.note{
+    color: teal;
+}
+ p{
+    color: purple;
+}
+.note{
+    color:navy
+}
